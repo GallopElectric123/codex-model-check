@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 模型检查"
+  short_description: "核对单次请求返回的模型与推理档位，检查用量和换模通知"
+  default_prompt: "使用 $codex-model-check 实测一次，告诉我服务端返回的模型和推理档位是否与请求一致。"
